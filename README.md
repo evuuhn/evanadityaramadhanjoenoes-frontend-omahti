@@ -18,16 +18,3 @@ A landing page project for the OmahTI Open Recruitment Frontend assignment, slic
 ## 3. Use of AI
 
 Used GitHub Copilot (with Figma MCP) and Gemini as coding assistants during development for reading Figma design tokens, generating boilerplate layouts, and troubleshooting CSS and JavaScript issues.
-
-## Folder Structure
-
-```text
-evanadityaramadhanjoenoes-frontend-omahti/
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-└── assets/
-    ├── fonts/
-    ├── icons/
-    └── images/
