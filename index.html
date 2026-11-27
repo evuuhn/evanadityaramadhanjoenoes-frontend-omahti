@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1ef" />
+    <title>OmahTI | Open Recruitment</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__brand" href="#home">OmahFE</a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#about">About</a></li>
+          <li><a class="site-nav__link" href="#portfolio">Portofolio</a></li>
+          <li><a class="site-nav__link" href="#testimonials">Testimonial</a></li>
+          <li><a class="site-nav__link" href="#faq">FAQ</a></li>
+          <li><a class="site-nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="site-header__button site-header__button--sign-in" type="button">Sign In</button>
+        <button class="site-header__button site-header__button--sign-up" type="button">Sign Up</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img class="hero__ellipse" src="./assets/images/hero-ellipse.svg" alt="" aria-hidden="true" />
+
+        <div class="hero__socials" aria-hidden="true">
+          <img src="./assets/icons/social-facebook.svg" alt="" width="44" height="44" />
+          <img src="./assets/icons/social-instagram.svg" alt="" width="44" height="44" />
+          <img src="./assets/icons/social-x.svg" alt="" width="44" height="44" />
+          <img src="./assets/icons/social-linkedin.svg" alt="" width="44" height="44" />
+        </div>
+
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <h1 class="hero__brand" id="hero-title" aria-label="OmahFE">
+              <span>Omah</span><span class="hero__brand-accent">FE</span>
+            </h1>
+            <p class="hero__headline">
+              <span>We Slice </span><span class="hero__headline-accent">FrontEnd</span><span> for </span><span class="hero__headline-accent">Everyone</span>
+            </p>
+            <p class="hero__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque efficitur quam orci. Donec cursus nibh vitae diam gravida mattis. Sed dignissim magna tortor, vitae varius libero consectetur viverra. Fusce posuere efficitur blandit. Interdum et malesuada fames ac ante ipsum primis in faucibus.</p>
+          </div>
+
+          <div class="hero__mark" aria-hidden="true">
+            <img class="hero__mark-layer hero__mark-layer--1" src="./assets/images/hero-mark-layer-1.svg" alt="" width="274" height="234" />
+            <img class="hero__mark-layer hero__mark-layer--2" src="./assets/images/hero-mark-layer-2.svg" alt="" width="274" height="234" />
+            <img class="hero__mark-layer hero__mark-layer--3" src="./assets/images/hero-mark-layer-3.svg" alt="" width="274" height="234" />
+            <img class="hero__mark-layer hero__mark-layer--4" src="./assets/images/hero-mark-layer-4.svg" alt="" width="274" height="234" />
+            <img class="hero__mark-star" src="./assets/images/hero-mark-star.svg" alt="" width="52" height="60" />
+            <img class="hero__mark-dot" src="./assets/images/hero-mark-dot.svg" alt="" width="16" height="16" />
+            <img class="hero__mark-underline" src="./assets/images/hero-mark-underline.svg" alt="" width="100" height="10" />
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__content">
+          <h2 class="about__title" id="about-title">
+            <img src="./assets/images/about-title.svg" alt="Tentang Kami" />
+          </h2>
+          <p class="about__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque efficitur quam orci. Donec cursus nibh vitae diam gravida mattis. Sed dignissim magna tortor, vitae varius libero consectetur viverra. Fusce posuere efficitur blandit. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec bibendum efficitur ante, ac lacinia lectus egestas et. Donec aliquet ac lorem ac semper. Duis ultrices nibh ipsum, quis dapibus turpis consectetur sed. Suspendisse iaculis diam vel turpis volutpat, vel suscipit risus consectetur. Nam convallis lacinia feugiat. Pellentesque auctor eleifend orci sed molestie. Vestibulum fermentum erat nunc, non finibus orci commodo non. Praesent iaculis gravida elit eget laoreet. Nullam vel pulvinar dui.</p>
+          <dl class="about__stats">
+            <div class="about__stat">
+              <dt class="about__stat-value">2015</dt>
+              <dd class="about__stat-label">Berdiri Sejak</dd>
+            </div>
+            <div class="about__stat">
+              <dt class="about__stat-value">225</dt>
+              <dd class="about__stat-label">Total Proyek</dd>
+            </div>
+          </dl>
+        </div>
+        <a class="about__button" href="#portfolio">
+          <span>Selengkapnya</span>
+          <img src="./assets/icons/arrow-right.svg" alt="" width="20" height="20" />
+        </a>
+      </section>
+      <section class="portfolio" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="portfolio__heading">
+          <h2 class="portfolio__title" id="portfolio-title">
+            <span class="portfolio__title-main">See Our Latest</span>
+            <span class="portfolio__title-accent">Portofolio</span>
+          </h2>
+        </div>
+
+        <ul class="portfolio__grid portfolio__grid--primary" aria-label="Portfolio projects">
+          <li class="portfolio__card">
+            <figure class="portfolio__figure">
+              <img class="portfolio__image" src="./assets/images/johnpork.jpg" alt="IM JOHN PORK WARNING" />
+              <figcaption class="portfolio__caption">Lorem Ipsum</figcaption>
+            </figure>
+          </li>
+          <li class="portfolio__card">
+            <figure class="portfolio__figure">
+              <img class="portfolio__image" src="./assets/images/freakbobimg.jpg" alt="freakiebob" />
+              <figcaption class="portfolio__caption">Lorem Ipsum</figcaption>
+            </figure>
+          </li>
+          <li class="portfolio__card">
+            <figure class="portfolio__figure">
+              <img class="portfolio__image" src="./assets/images/messicute.png" alt="messi washed" />
+              <figcaption class="portfolio__caption">Lorem Ipsum</figcaption>
+            </figure>
+          </li>
+          <li class="portfolio__card">
+            <figure class="portfolio__figure">
+              <img class="portfolio__image" src="./assets/images/putthefriesinthebag.jpg" alt="cs job market cooked" />
+              <figcaption class="portfolio__caption">Lorem Ipsum</figcaption>
+            </figure>
+          </li>
+        </ul>
+
+        <div class="portfolio__extra-row" id="portfolio-extra" aria-hidden="true">
+          <ul class="portfolio__grid portfolio__grid--extra" aria-label="More portfolio projects">
+            <li class="portfolio__card">
+              <figure class="portfolio__figure">
+                <img class="portfolio__image" src="./assets/images/laptopmeme.jpg" alt="computer science not computer engineering" />
+                <figcaption class="portfolio__caption">Lorem Ipsum</figcaption>
+              </figure>
+            </li>
+            <li class="portfolio__card">
+              <figure class="portfolio__figure">
+                <img class="portfolio__image" src="./assets/images/ygkitarasakan.jpg" alt="what we feels like" />
+                <figcaption class="portfolio__caption">Lorem Ipsum</figcaption>
+              </figure>
+            </li>
+            <li class="portfolio__card">
+              <figure class="portfolio__figure">
+                <img class="portfolio__image" src="./assets/images/funnycats.jpg" alt="kucing kucing lucu (kaya kating omahTI)" />
+                <figcaption class="portfolio__caption">Lorem Ipsum</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+
+        <div class="portfolio__controls">
+          <button class="portfolio__toggle" type="button" aria-expanded="false" aria-controls="portfolio-extra">
+            <span class="portfolio__toggle-label" aria-live="polite">Show More</span>
+            <span class="portfolio__toggle-icon" aria-hidden="true">↓</span>
+          </button>
+        </div>
+      </section>
+      <section class="testimonials" id="testimonials" aria-labelledby="testimonials-title">
+        <h2 class="testimonials__title" id="testimonials-title">
+          What They Say about Omah<span class="testimonials__title-accent">FE</span>?
+        </h2>
+
+        <div class="testimonials__carousel" role="region" aria-label="Testimoni OmahFE">
+          <button
+            class="testimonials__arrow testimonials__arrow--previous"
+            type="button"
+            aria-label="Testimoni sebelumnya"
+            aria-controls="testimonials-track"
+            disabled
+          >
+            &lt;
+          </button>
+
+          <ul class="testimonials__track" id="testimonials-track" aria-live="polite">
+            <li class="testimonials__slide" aria-label="1 dari 6">
+              <article class="testimonials__card">
+                <img
+                  class="testimonials__image"
+                  src="./assets/images/camtuckerpose.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <div class="testimonials__content">
+                  <h3 class="testimonials__name">Janu Pasha Shandy</h3>
+                  <p class="testimonials__role">Staff of OmahFE</p>
+                  <blockquote class="testimonials__quote">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                    consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </blockquote>
+                </div>
+              </article>
+            </li>
+            <li class="testimonials__slide" aria-label="2 dari 6">
+              <article class="testimonials__card">
+                <img
+                  class="testimonials__image"
+                  src="./assets/images/phildunphypose.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <div class="testimonials__content">
+                  <h3 class="testimonials__name">Janu Pasha Shandy</h3>
+                  <p class="testimonials__role">Staff of OmahFE</p>
+                  <blockquote class="testimonials__quote">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                    consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </blockquote>
+                </div>
+              </article>
+            </li>
+            <li class="testimonials__slide" aria-label="3 dari 6">
+              <article class="testimonials__card">
+                <img
+                  class="testimonials__image"
+                  src="./assets/images/gloriapritchettpose.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <div class="testimonials__content">
+                  <h3 class="testimonials__name">Janu Pasha Shandy</h3>
+                  <p class="testimonials__role">Staff of OmahFE</p>
+                  <blockquote class="testimonials__quote">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                    consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </blockquote>
+                </div>
+              </article>
+            </li>
+            <li class="testimonials__slide" aria-label="4 dari 6">
+              <article class="testimonials__card">
+                <img
+                  class="testimonials__image"
+                  src="./assets/images/jaypritchettpose.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <div class="testimonials__content">
+                  <h3 class="testimonials__name">Janu Pasha Shandy</h3>
+                  <p class="testimonials__role">Staff of OmahFE</p>
+                  <blockquote class="testimonials__quote">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                    consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </blockquote>
+                </div>
+              </article>
+            </li>
+            <li class="testimonials__slide" aria-label="5 dari 6">
+              <article class="testimonials__card">
+                <img
+                  class="testimonials__image"
+                  src="./assets/images/mannydelgadopose.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <div class="testimonials__content">
+                  <h3 class="testimonials__name">Janu Pasha Shandy</h3>
+                  <p class="testimonials__role">Staff of OmahFE</p>
+                  <blockquote class="testimonials__quote">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                    consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </blockquote>
+                </div>
+              </article>
+            </li>
+            <li class="testimonials__slide" aria-label="6 dari 6">
+              <article class="testimonials__card">
+                <img
+                  class="testimonials__image"
+                  src="./assets/images/lukedunphypose.png"
+                  alt=""
+                  loading="lazy"
+                />
+                <div class="testimonials__content">
+                  <h3 class="testimonials__name">Janu Pasha Shandy</h3>
+                  <p class="testimonials__role">Staff of OmahFE</p>
+                  <blockquote class="testimonials__quote">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                    consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </blockquote>
+                </div>
+              </article>
+            </li>
+          </ul>
+
+          <button
+            class="testimonials__arrow testimonials__arrow--next"
+            type="button"
+            aria-label="Testimoni berikutnya"
+            aria-controls="testimonials-track"
+          >
+            &gt;
+          </button>
+        </div>
+      </section>
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <h2 class="faq__title" id="faq-title">FAQ</h2>
+        <div class="faq__list">
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button
+                class="faq__question"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-answer-1"
+              >
+                <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet</span>
+                <span class="faq__icon" aria-hidden="true">›</span>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-1" hidden>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+            </div>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button
+                class="faq__question"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-answer-2"
+              >
+                <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet</span>
+                <span class="faq__icon" aria-hidden="true">›</span>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-2" hidden>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+            </div>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button
+                class="faq__question"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-answer-3"
+              >
+                <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet</span>
+                <span class="faq__icon" aria-hidden="true">›</span>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-3" hidden>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+            </div>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button
+                class="faq__question"
+                type="button"
+                aria-expanded="true"
+                aria-controls="faq-answer-4"
+              >
+                <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet</span>
+                <span class="faq__icon" aria-hidden="true">›</span>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-4">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
+                consectetur adipiscing elit.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact__inner">
+          <div class="contact__intro">
+            <h2 class="contact__pitch">Punya Ide? Yuk kita wujudkan.</h2>
+            <p class="contact__description">
+              Ceritakan ide, pertanyaan, atau kebutuhan digitalmu kepada tim OmahFE. Kami siap membantu
+              mewujudkannya bersama.
+            </p>
+          </div>
+
+          <div class="contact__panel">
+            <h2 class="contact__title" id="contact-title">Contact Us!</h2>
+            <form class="contact__form" novalidate>
+              <div class="contact__name-fields">
+                <div class="contact__field">
+                  <label class="contact__label" for="contact-first-name">First Name</label>
+                  <input
+                    class="contact__input"
+                    id="contact-first-name"
+                    name="firstName"
+                    type="text"
+                    autocomplete="given-name"
+                    required
+                  />
+                </div>
+                <div class="contact__field">
+                  <label class="contact__label" for="contact-last-name">Last Name</label>
+                  <input
+                    class="contact__input"
+                    id="contact-last-name"
+                    name="lastName"
+                    type="text"
+                    autocomplete="family-name"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="contact__field">
+                <label class="contact__label" for="contact-email">Email</label>
+                <input
+                  class="contact__input"
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="contact__field">
+                <label class="contact__label" for="contact-message">Message</label>
+                <textarea
+                  class="contact__input contact__textarea"
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+              <button class="contact__submit" type="submit">Send</button>
+              <p class="contact__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__brand-block">
+          <a class="site-footer__brand" href="#home" aria-label="OmahFE, kembali ke beranda">
+            Omah<span>FE</span>
+          </a>
+          <address class="site-footer__address">
+            Gedung Fakultas MIPA UGM Sekip Utara, Bulaksumur, Sinduadi, Mlati, Sleman, DI Yogyakarta
+          </address>
+        </div>
+
+        <nav class="site-footer__column" aria-label="Page">
+          <h2 class="site-footer__heading">Page</h2>
+          <ul class="site-footer__links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portofolio</a></li>
+            <li><a href="#testimonials">Testimonial</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <nav class="site-footer__column" aria-label="Support">
+          <h2 class="site-footer__heading">Support</h2>
+          <ul class="site-footer__links">
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-footer__column">
+          <h2 class="site-footer__heading">Connect with Us</h2>
+          <ul class="site-footer__socials">
+            <li><img src="./assets/icons/social-facebook.svg" alt="Facebook" width="44" height="44" /></li>
+            <li><img src="./assets/icons/social-instagram.svg" alt="Instagram" width="44" height="44" /></li>
+            <li><img src="./assets/icons/social-x.svg" alt="X" width="44" height="44" /></li>
+            <li><img src="./assets/icons/social-linkedin.svg" alt="LinkedIn" width="44" height="44" /></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© OmahFE 2026</p>
+      </div>
+    </footer>
+  </body>
+</html>
